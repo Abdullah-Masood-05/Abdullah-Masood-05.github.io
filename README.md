@@ -1,0 +1,1 @@
+Redirects the old Nilesoft Shell Pro docs address (abdullah-masood-05.github.io/Shell/...) to https://nilesoftshellpro.github.io/Shell/. The project lives at https://github.com/NilesoftShellPro/Shell.
